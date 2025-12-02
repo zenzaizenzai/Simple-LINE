@@ -1,0 +1,7 @@
+{
+  "name": "RakuRaku Connect",
+  "description": "A simplified communication application designed for elderly users with high contrast, large text, and AI assistance.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
